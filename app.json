@@ -1,0 +1,85 @@
+{
+  "expo": {
+    "name": "رفيق الدواء - منبه الأدوية",
+    "slug": "rafeeq-aldawa-pro",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#2B5BA9"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.rafeeq.aldawa.pro",
+      "infoPlist": {
+        "UIBackgroundModes": [
+          "audio",
+          "fetch",
+          "remote-notification",
+          "processing"
+        ],
+        "NSLocationWhenInUseUsageDescription": "نحتاج الموقع لإيجاد أقرب صيدلية",
+        "NSLocationAlwaysUsageDescription": "نحتاج الموقع للتنبيهات"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#2B5BA9"
+      },
+      "package": "com.rafeeq.aldawa.pro",
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "VIBRATE",
+        "RECEIVE_BOOT_COMPLETED",
+        "SCHEDULE_EXACT_ALARM",
+        "USE_EXACT_ALARM",
+        "USE_FULL_SCREEN_INTENT",
+        "WAKE_LOCK",
+        "FOREGROUND_SERVICE",
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CALL_PHONE",
+        "SEND_SMS",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "POST_NOTIFICATIONS"
+      ],
+      "notification": {
+        "icon": "./assets/notification-icon.png",
+        "color": "#2B5BA9",
+        "sounds": [
+          "./assets/alarm-sound.wav"
+        ],
+        "channelId": "medicine-alarm"
+      }
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#2B5BA9",
+          "sounds": [
+            "./assets/alarm-sound.wav"
+          ],
+          "enableBackgroundRemoteNotifications": true
+        }
+      ],
+      [
+        "expo-background-fetch",
+        {
+          "startOnBoot": true,
+          "minimumInterval": 60
+        }
+      ]
+    ]
+  }
+}
